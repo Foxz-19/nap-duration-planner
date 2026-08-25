@@ -1,0 +1,6 @@
+# Generated dependencies, build output, and browser-test artifacts
+node_modules/
+dist/
+playwright-report/
+test-results/
+package-lock.json
