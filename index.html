@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f4ec" />
+    <title>Doze — Nap duration planner</title>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <a class="wordmark" href="/" aria-label="Doze home">doze<span>·</span></a>
+        <p>nap duration planner</p>
+      </header>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">A softer afternoon</p>
+        <h1 id="page-title">Wake up on<br /><em>your own terms.</em></h1>
+        <p class="lede">Find the best little pocket of sleep before your next thing.</p>
+      </section>
+      <section class="planner" aria-labelledby="planner-title">
+        <div class="planner-heading"><h2 id="planner-title">Plan your doze</h2><div class="planner-tools"><label class="format-label">Time format <select id="time-format" aria-label="Alarm time format"><option value="12h">12-hour</option><option value="24h">24-hour</option></select></label><button id="refresh-now" class="quiet" type="button">Use current time</button><span id="window" aria-live="polite">Choose a wake-up time</span></div></div>
+        <form id="planner-form" novalidate>
+          <div class="time-fields">
+            <label>It’s now <input id="now" name="now" type="time" required aria-describedby="time-help" /></label>
+            <span class="arrow" aria-hidden="true">→</span>
+            <label>Wake me at <input id="wake" name="wake" type="time" required aria-describedby="time-help" /></label>
+          </div>
+          <p id="time-help" class="hint">If your wake-up time has passed, we’ll treat it as tomorrow.</p>
+          <p id="form-error" class="form-error" role="alert"></p>
+          <button id="plan" type="submit">Find my perfect nap <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+      <section id="results" class="results" aria-live="polite" aria-label="Nap recommendations" aria-busy="false">
+        <div class="empty"><span aria-hidden="true">☾</span><p>Set your times, then let the math do the dreaming.</p></div>
+      </section>
+      <footer><span>Made for the in-between hours.</span><span id="clock-status">Using your local time</span></footer>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

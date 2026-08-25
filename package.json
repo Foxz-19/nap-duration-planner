@@ -1,0 +1,8 @@
+{
+  "name": "doze-planner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "tsc && vite build", "test": "vitest run" },
+  "devDependencies": { "@types/node": "^22.10.5", "typescript": "^5.7.3", "vite": "^6.0.7", "vitest": "^3.0.2" }
+}
